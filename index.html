@@ -1,38 +1,176 @@
-<html>
- <head>
- <title>my page</title>
- </head>
- <body>
- <h1><center><b><capitalize><i>welcome to mca class</h1></center><b/></capitalize></i>
- <p><strong><i>two-year postgraduate degree program that equips students with specialized knowledge in computer science, software development, and application programming</i></strong></p>
- <img src="dow.jpg" height="200px" width="400px">
- <table border=1>
- <th>students</th>
- <th>roll no</th>
- <th>place</th>
- <tr>
- <td>suhaila</td>
- <td>52</td>
- <td>ponnani</td>
- <tr>
- <td>sana</td>
- <td>34</td>
- <td>chavakkad</td>
- </tr>
- <td>abrna</td>
- <td> 3</td>
- <td>valanchery</td>
- </tr>
- 
- </table>
- <ul>facilities
- <li>canteen</li>
- <li>library</li>
- </ul>
- <ol> <capitalize>departments</capitalize>
- <li>mca</li>
- <li>mba</li>
- <li>bca</li>
- </ol>
- </body>
- </html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio | MCA S1 Student</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f5f5f5;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #0d6efd;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin-bottom: 10px;
+    }
+
+    nav {
+      background: #023e8a;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 30px auto;
+    }
+
+    section {
+      margin-bottom: 40px;
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #0d6efd;
+      margin-bottom: 15px;
+    }
+
+    .skills-list, .project-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .skill, .project {
+      flex: 1 1 250px;
+      background: #e7f1ff;
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #0d6efd;
+      color: #fff;
+      margin-top: 30px;
+    }
+
+    @media(max-width: 768px) {
+      .skills-list, .project-list {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>John Doe</h1>
+    <p>MCA Student | Aspiring Software Developer</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container">
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        Hello! I am John Doe, an MCA student passionate about software development,
+        data structures, and web technologies. I enjoy learning new frameworks,
+        solving programming challenges, and building applications that make an impact.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills-list">
+        <div class="skill">C / C++</div>
+        <div class="skill">Java</div>
+        <div class="skill">Python</div>
+        <div class="skill">HTML, CSS, JavaScript</div>
+        <div class="skill">MySQL / MongoDB</div>
+        <div class="skill">Data Structures & Algorithms</div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project-list">
+        <div class="project">
+          <h3>Library Management System</h3>
+          <p>A web-based system developed using PHP and MySQL to manage book records, users, and transactions efficiently.</p>
+        </div>
+        <div class="project">
+          <h3>Student Attendance Tracker</h3>
+          <p>Python and Flask-based application to track student attendance and generate reports.</p>
+        </div>
+        <div class="project">
+          <h3>Portfolio Website</h3>
+          <p>Personal responsive portfolio built using HTML, CSS, and JavaScript to showcase academic and personal projects.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <p><strong>Master of Computer Applications (MCA)</strong><br>
+         XYZ University, 2023–2025<br>
+         CGPA: 8.7 / 10
+      </p>
+      <br>
+      <p><strong>Bachelor of Science in Computer Science</strong><br>
+         ABC College, 2020–2023<br>
+         CGPA: 8.5 / 10
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p>Email: johndoe@example.com</p>
+      <p>Phone: +91 98765 43210</p>
+      <p>LinkedIn: <a href="https://linkedin.com/in/johndoe" target="_blank">linkedin.com/in/johndoe</a></p>
+      <p>GitHub: <a href="https://github.com/johndoe" target="_blank">github.com/johndoe</a></p>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2025 John Doooe | MCA Portfolio</p>
+  </footer>
+</body>
+</html>
